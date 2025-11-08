@@ -1,0 +1,7 @@
+image:
+  repository: YOUR_DOCKER_REPO/nextjs-convex-app
+  tag: "latest"
+replicaCount: 2
+service:
+  type: ClusterIP
+  port: 80
